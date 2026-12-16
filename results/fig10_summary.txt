@@ -1,7 +1,0 @@
-Graph                      LE     LINE
-Facebook                0.983    0.033
-LastFM                  0.986    0.037
-ca-HepTh                0.280    0.019
-Protein-Protein         0.999    0.033
-Autonomous Systems      1.000    0.187
-Wikipedia               1.004    0.024
