@@ -1,0 +1,14 @@
+{
+ "parent_dir": "embeddings/",
+ "graphNames": [
+  "karate"
+ ],
+ "algNames": [
+  "n2v", "lap"
+ ],
+ "d_s": [
+  2
+ ],
+ "override": false,
+ "subset": false
+}

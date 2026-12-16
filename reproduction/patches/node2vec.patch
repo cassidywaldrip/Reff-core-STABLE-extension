@@ -1,0 +1,33 @@
+diff --git a/src/main.py b/src/main.py
+index 82ac735..761bc38 100644
+--- a/src/main.py
++++ b/src/main.py
+@@ -83,9 +83,9 @@ def learn_embeddings(walks):
+ 	'''
+ 	Learn embeddings by optimizing the Skipgram objective using SGD.
+ 	'''
+-	walks = [map(str, walk) for walk in walks]
+-	model = Word2Vec(walks, size=args.dimensions, window=args.window_size, min_count=0, sg=1, workers=args.workers, iter=args.iter)
+-	model.save_word2vec_format(args.output)
++	walks = [list(map(str, walk)) for walk in walks]  # REPRO: py3
++	model = Word2Vec(walks, vector_size=args.dimensions, window=args.window_size, min_count=0, sg=1, workers=args.workers, epochs=args.iter)  # REPRO: gensim 4 API
++	model.wv.save_word2vec_format(args.output)  # REPRO: gensim 4 API
+ 	
+ 	return
+ 
+diff --git a/src/node2vec.py b/src/node2vec.py
+index 0293411..66ff654 100644
+--- a/src/node2vec.py
++++ b/src/node2vec.py
+@@ -43,9 +43,9 @@ class Graph():
+ 		G = self.G
+ 		walks = []
+ 		nodes = list(G.nodes())
+-		print 'Walk iteration:'
++		print('Walk iteration:')
+ 		for walk_iter in range(num_walks):
+-			print str(walk_iter+1), '/', str(num_walks)
++			print(str(walk_iter+1), '/', str(num_walks))
+ 			random.shuffle(nodes)
+ 			for node in nodes:
+ 				walks.append(self.node2vec_walk(walk_length=walk_length, start_node=node))

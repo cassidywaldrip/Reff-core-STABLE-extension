@@ -1,0 +1,97 @@
+source,graph,algorithm,mean,sd,se,ci95_halfwidth,n_trials
+paper,Autonomous Systems,LE,0.693,,,0.002,5
+paper,Autonomous Systems,Stable LE,0.699,,,0.02,5
+paper,Autonomous Systems,LINE,0.693,,,0.007,5
+paper,Autonomous Systems,Stable LINE,0.672,,,0.004,5
+paper,Facebook,LE,0.982,,,0.0,5
+paper,Facebook,Stable LE,0.924,,,0.047,5
+paper,Facebook,LINE,0.971,,,0.001,5
+paper,Facebook,Stable LINE,0.933,,,0.001,5
+paper,LastFM,LE,0.91,,,0.001,5
+paper,LastFM,Stable LE,0.785,,,0.001,5
+paper,LastFM,LINE,0.914,,,0.001,5
+paper,LastFM,Stable LINE,0.895,,,0.002,5
+paper,Protein-Protein,LE,0.77,,,0.016,5
+paper,Protein-Protein,Stable LE,0.761,,,0.008,5
+paper,Protein-Protein,LINE,0.638,,,0.036,5
+paper,Protein-Protein,Stable LINE,0.66,,,0.022,5
+paper,Wikipedia,LE,0.614,,,0.001,5
+paper,Wikipedia,Stable LE,0.615,,,0.001,5
+paper,Wikipedia,LINE,0.458,,,0.008,5
+paper,Wikipedia,Stable LINE,0.499,,,0.003,5
+paper,ca-HepTh,LE,0.811,,,0.008,5
+paper,ca-HepTh,Stable LE,0.811,,,0.008,5
+paper,ca-HepTh,LINE,0.893,,,0.003,5
+paper,ca-HepTh,Stable LINE,0.89,,,0.001,5
+repro_code_hyperparams,Autonomous Systems,LE,0.6962,0.02504085570880691,0.006465521142332805,0.0127,15
+repro_code_hyperparams,Autonomous Systems,Stable LE,0.6806,0.019441550499498753,0.005019786753933944,0.0098,15
+repro_code_hyperparams,Autonomous Systems,LINE,0.6941,0.006789467140939327,0.0017530328777653663,0.0034,15
+repro_code_hyperparams,Autonomous Systems,Stable LINE,0.6672,0.004671315979995221,0.001206128599692938,0.0024,15
+repro_code_hyperparams,Facebook,LE,0.9832,0.001043828262795644,0.0002695152985405432,0.0005,15
+repro_code_hyperparams,Facebook,Stable LE,0.9438,0.03785661016541583,0.009774534714301461,0.0192,15
+repro_code_hyperparams,Facebook,LINE,0.9701,0.001007412989431699,0.00026011291538813325,0.0005,15
+repro_code_hyperparams,Facebook,Stable LINE,0.933,0.004601954741517354,0.0011882196049264645,0.0023,15
+repro_code_hyperparams,LastFM,LE,0.905,0.0056388833751927865,0.001455953426888502,0.0029,15
+repro_code_hyperparams,LastFM,Stable LE,0.7506,0.06821739758045553,0.017613656316714292,0.0345,15
+repro_code_hyperparams,LastFM,LINE,0.9076,0.003133553815378447,0.0008090801160936956,0.0016,15
+repro_code_hyperparams,LastFM,Stable LINE,0.8932,0.004068479903458271,0.0010504769940315628,0.0021,15
+repro_code_hyperparams,Protein-Protein,LE,0.7774,0.011047409931832645,0.00285242897898095,0.0056,15
+repro_code_hyperparams,Protein-Protein,Stable LE,0.7593,0.012556878544549786,0.0032421720988927033,0.0064,15
+repro_code_hyperparams,Protein-Protein,LINE,0.6297,0.04496206163632882,0.011609154395243527,0.0228,15
+repro_code_hyperparams,Protein-Protein,Stable LINE,0.6502,0.04578372232969574,0.01182130627401975,0.0232,15
+repro_code_hyperparams,Wikipedia,LE,0.6124,0.0042648431295756834,0.0011011777610022496,0.0022,15
+repro_code_hyperparams,Wikipedia,Stable LE,0.6137,0.0040808316327626245,0.0010536661968244044,0.0021,15
+repro_code_hyperparams,Wikipedia,LINE,0.4419,0.01808088007344208,0.004668463160614314,0.0092,15
+repro_code_hyperparams,Wikipedia,Stable LINE,0.4929,0.010461205917801732,0.0027010717533928388,0.0053,15
+repro_code_hyperparams,ca-HepTh,LE,0.805,0.005328604529819485,0.0013758397735010846,0.0027,15
+repro_code_hyperparams,ca-HepTh,Stable LE,0.805,0.00725070856442956,0.001872124901215945,0.0037,15
+repro_code_hyperparams,ca-HepTh,LINE,0.8917,0.004961842623942935,0.0012811422566022064,0.0025,15
+repro_code_hyperparams,ca-HepTh,Stable LINE,0.8906,0.005985988229430764,0.0015455755148785979,0.003,15
+repro_paper_hyperparams,Autonomous Systems,LE,0.691,0.015545396558072123,0.006952112688208104,0.0136,5
+repro_paper_hyperparams,Autonomous Systems,Stable LE,0.6493,0.015680144208523383,0.007012373669451584,0.0137,5
+repro_paper_hyperparams,Autonomous Systems,LINE,0.6934,0.004584423325839388,0.002050216438842508,0.004,5
+repro_paper_hyperparams,Autonomous Systems,Stable LINE,0.6718,0.0037777221789774746,0.001689448718460452,0.0033,5
+repro_paper_hyperparams,Facebook,LE,0.9838,0.0011725647250234738,0.0005243868866341672,0.001,5
+repro_paper_hyperparams,Facebook,Stable LE,0.9477,0.010308628950838927,0.004610159017779635,0.009,5
+repro_paper_hyperparams,Facebook,LINE,0.9711,0.0012585092716175552,0.00056282245633012,0.0011,5
+repro_paper_hyperparams,Facebook,Stable LINE,0.9748,0.0010849806755452915,0.0004852181089585831,0.001,5
+repro_paper_hyperparams,LastFM,LE,0.9076,0.003439306675920275,0.0015381047045653147,0.003,5
+repro_paper_hyperparams,LastFM,Stable LE,0.6992,0.08531629332512852,0.038154606292659786,0.0748,5
+repro_paper_hyperparams,LastFM,LINE,0.9068,0.0030095360138621984,0.001345905421545925,0.0026,5
+repro_paper_hyperparams,LastFM,Stable LINE,0.9008,0.003755786900685437,0.0016796389637871777,0.0033,5
+repro_paper_hyperparams,Protein-Protein,LE,0.7787,0.010007500733394716,0.004475490384949917,0.0088,5
+repro_paper_hyperparams,Protein-Protein,Stable LE,0.6118,0.03173993040494508,0.014194528397313923,0.0278,5
+repro_paper_hyperparams,Protein-Protein,LINE,0.6218,0.05218031714741111,0.02333574724582183,0.0457,5
+repro_paper_hyperparams,Protein-Protein,Stable LINE,0.6132,0.11136872596349846,0.04980560836438566,0.0976,5
+repro_paper_hyperparams,Wikipedia,LE,0.6168,0.0037537847065403805,0.001678743555344678,0.0033,5
+repro_paper_hyperparams,Wikipedia,Stable LE,0.6201,0.004179256105163549,0.001869020149305341,0.0037,5
+repro_paper_hyperparams,Wikipedia,LINE,0.4345,0.010191985458919911,0.004557994462366862,0.0089,5
+repro_paper_hyperparams,Wikipedia,Stable LINE,0.4748,0.010511851779010208,0.004701043029453784,0.0092,5
+repro_paper_hyperparams,ca-HepTh,LE,0.8058,0.0066442023975803784,0.002971377643451362,0.0058,5
+repro_paper_hyperparams,ca-HepTh,Stable LE,0.8059,0.008284879126406144,0.0037051105824026423,0.0073,5
+repro_paper_hyperparams,ca-HepTh,LINE,0.8916,0.004218561509365742,0.001886598060441183,0.0037,5
+repro_paper_hyperparams,ca-HepTh,Stable LINE,0.8958,0.005513720838944247,0.0024658109209673013,0.0048,5
+repro_paper_hyperparams_shared_graph_fix,Autonomous Systems,LE,0.691,0.015545396558072123,0.006952112688208104,0.0136,5
+repro_paper_hyperparams_shared_graph_fix,Autonomous Systems,Stable LE,0.6493,0.015680144208523383,0.007012373669451584,0.0137,5
+repro_paper_hyperparams_shared_graph_fix,Autonomous Systems,LINE,0.6921,0.002560395304719667,0.0011450435901248926,0.0022,5
+repro_paper_hyperparams_shared_graph_fix,Autonomous Systems,Stable LINE,0.6705,0.003909869045076954,0.0017485465935828516,0.0034,5
+repro_paper_hyperparams_shared_graph_fix,Facebook,LE,0.9838,0.0011725647250234738,0.0005243868866341672,0.001,5
+repro_paper_hyperparams_shared_graph_fix,Facebook,Stable LE,0.9477,0.010308628950838927,0.004610159017779635,0.009,5
+repro_paper_hyperparams_shared_graph_fix,Facebook,LINE,0.9725,0.0012346034658984768,0.0005521314550011675,0.0011,5
+repro_paper_hyperparams_shared_graph_fix,Facebook,Stable LINE,0.9752,0.0006551796693297602,0.00029300525561943555,0.0006,5
+repro_paper_hyperparams_shared_graph_fix,LastFM,LE,0.9076,0.003439306675920275,0.0015381047045653147,0.003,5
+repro_paper_hyperparams_shared_graph_fix,LastFM,Stable LE,0.6992,0.08531629332512852,0.038154606292659786,0.0748,5
+repro_paper_hyperparams_shared_graph_fix,LastFM,LINE,0.908,0.0032536849959819416,0.0014550921656773502,0.0029,5
+repro_paper_hyperparams_shared_graph_fix,LastFM,Stable LINE,0.9018,0.001891006728131399,0.0008456839180022544,0.0017,5
+repro_paper_hyperparams_shared_graph_fix,Protein-Protein,LE,0.7787,0.010007500733394716,0.004475490384949917,0.0088,5
+repro_paper_hyperparams_shared_graph_fix,Protein-Protein,Stable LE,0.6118,0.03173993040494508,0.014194528397313923,0.0278,5
+repro_paper_hyperparams_shared_graph_fix,Protein-Protein,LINE,0.7124,0.0070720480983811704,0.003162716057625683,0.0062,5
+repro_paper_hyperparams_shared_graph_fix,Protein-Protein,Stable LINE,0.7034,0.006375756041190018,0.0028513247832111658,0.0056,5
+repro_paper_hyperparams_shared_graph_fix,Wikipedia,LE,0.6168,0.0037537847065403805,0.001678743555344678,0.0033,5
+repro_paper_hyperparams_shared_graph_fix,Wikipedia,Stable LE,0.6201,0.004179256105163549,0.001869020149305341,0.0037,5
+repro_paper_hyperparams_shared_graph_fix,Wikipedia,LINE,0.5,0.0030465456879579453,0.0013624566509665655,0.0027,5
+repro_paper_hyperparams_shared_graph_fix,Wikipedia,Stable LINE,0.5187,0.005789546030306333,0.002589163696525804,0.0051,5
+repro_paper_hyperparams_shared_graph_fix,ca-HepTh,LE,0.8058,0.0066442023975803784,0.002971377643451362,0.0058,5
+repro_paper_hyperparams_shared_graph_fix,ca-HepTh,Stable LE,0.8059,0.008284879126406144,0.0037051105824026423,0.0073,5
+repro_paper_hyperparams_shared_graph_fix,ca-HepTh,LINE,0.8922,0.0038932819059559177,0.001741128599457475,0.0034,5
+repro_paper_hyperparams_shared_graph_fix,ca-HepTh,Stable LINE,0.8952,0.0052683498573241295,0.0023560776820456143,0.0046,5
