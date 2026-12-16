@@ -1,0 +1,19 @@
+{
+ "parent_dir": "embeddings_all_cores/",
+ "graphNames": [
+  "physics"
+ ],
+ "algNames": [
+  "pca",
+  "HOPE",
+  "lap",
+  "n2v"
+ ],
+ "d_s": [
+  2,
+  10,
+  20
+ ],
+ "override": false,
+ "subset": false
+}

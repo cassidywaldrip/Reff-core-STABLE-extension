@@ -1,0 +1,13 @@
+graph,algorithm,repro_ratio,paper_ratio_digitized,alpha,dimension,n_runs
+Autonomous Systems,LE,0.9995,,100000.0,32,1
+Facebook,LE,0.9831,0.981,1000000.0,32,1
+LastFM,LE,0.9861,0.976,100000.0,32,1
+Protein-Protein,LE,0.9993,0.995,100000.0,32,1
+Wikipedia,LE,1.0045,0.99,100000.0,32,1
+ca-HepTh,LE,0.2804,0.276,100000.0,32,1
+Autonomous Systems,LINE,0.1872,,100.0,32,1
+Facebook,LINE,0.0335,0.0368,100.0,32,1
+LastFM,LINE,0.0368,0.0411,100.0,32,1
+Protein-Protein,LINE,0.0328,0.0297,100.0,32,1
+Wikipedia,LINE,0.0237,0.0247,100.0,32,1
+ca-HepTh,LINE,0.0188,0.0201,100.0,32,1
